@@ -1,0 +1,40 @@
+name: Windows build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - run: choco install nsis --yes --no-progress
+      - run: ./packaging/build-windows.ps1
+      - name: Smoke-test installed application
+        shell: pwsh
+        run: |
+          $InstallDir = Join-Path $env:RUNNER_TEMP "CncLathe"
+          $Installer = Get-ChildItem "dist/CNC-Lathe-v*-Setup-x64.exe" | Select-Object -First 1
+          $Setup = Start-Process $Installer.FullName -ArgumentList "/S /D=$InstallDir" -Wait -PassThru
+          if ($Setup.ExitCode -ne 0) { throw "Installation failed." }
+          $Desktop = [Environment]::GetFolderPath("DesktopDirectory")
+          $Programs = [Environment]::GetFolderPath("Programs")
+          foreach ($Folder in @($Desktop, $Programs)) {
+            if (!(Test-Path (Join-Path $Folder "CNC Lathe CAD-CAM.lnk"))) {
+              throw "Missing installed shortcut in $Folder"
+            }
+          }
+          $App = Start-Process (Join-Path $InstallDir "CncLathe.exe") -ArgumentList "--smoke-test" -Wait -PassThru
+          if ($App.ExitCode -ne 0) { throw "Installed application smoke test failed." }
+          $Uninstaller = Start-Process (Join-Path $InstallDir "Uninstall.exe") -ArgumentList "/S" -Wait -PassThru
+          if ($Uninstaller.ExitCode -ne 0 -or (Test-Path (Join-Path $InstallDir "CncLathe.exe"))) {
+            throw "Uninstallation failed."
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cnc-lathe-windows
+          path: |
+            dist/CNC-Lathe-v*-Setup-x64.exe
+            dist/Windows-PE-Audit.csv
+          if-no-files-found: error

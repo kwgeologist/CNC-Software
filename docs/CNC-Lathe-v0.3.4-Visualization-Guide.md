@@ -1,0 +1,9 @@
+# CNC Lathe CAD/CAM v0.3.4 Visualization Guide
+
+The v0.3.4 installer bundles the original XZ turning contact sheet obtained from the user’s GitHub draft release. The Machining and Simulation workspaces crop the 14 glyphs from that PNG. Its SHA-256 is `7911fb530914f996a23a84f12e9a208bafaa6dd9a06bde520edb78af4f7d6997`. To use a local copy, choose **Machining → Import Icon Sheet…** and select the complete original 1448 × 1086 PNG. The application copies the PNG byte-for-byte to the current user's application data directory and uses rectangular crops. It refreshes the Machining toolbar, operation tree and dropdown, and Simulation playback controls immediately. Tool Library reads the same artwork on open. **Save Icon Sheet…** exports a versioned contact sheet using the imported glyph pixels. Existing icons remain available when the artwork is missing.
+
+The parameter pane now uses hatched engineering sections with a clearance line, lathe centerline, and operation-specific dimensions. Roughing shows successive levels and radial allowance. Finishing shows the approach and compensated path concept. Facing shows the face plane and stop radius. The grooving and threading plates show width and root or pitch and radial depth. The plates are schematic and their callouts use the configured values.
+
+Tool Library previews have chamfered holder edges, a modeled insert seat and socket, distinct cutting profiles, a cutting-edge leader, width dimension, and offsets. The Simulation viewport uses a cooler steel lighting model with separate highlights, dashed rapid overlays, and selected movement halos. Chuck collars and tailstock profiles are illustrative. The diagnostic panel shows the visible and total counts without changing findings, filters, or the frame reached by clicking a movement.
+
+Machining, simulation, project data and export restrictions retain the v0.3.3 behavior. Fixture and holder art remains illustrative.

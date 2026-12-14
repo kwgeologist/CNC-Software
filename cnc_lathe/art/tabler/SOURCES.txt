@@ -1,0 +1,24 @@
+Tabler Icons v3.31.0. MIT License, see LICENSE.txt.
+https://github.com/tabler/tabler-icons/tree/v3.31.0/icons/outline
+
+bitmap.svg: photo-plus.svg
+copy.svg: copy.svg
+crop.svg: crop.svg
+cut.svg: scissors.svg
+delete.svg: trash.svg
+export.svg: file-export.svg
+fit.svg: maximize.svg
+grid.svg: grid-dots.svg
+import.svg: file-import.svg
+measure.svg: ruler-measure.svg
+new.svg: file-plus.svg
+open.svg: folder-open.svg
+pan.svg: hand-move.svg
+paste.svg: clipboard.svg
+properties.svg: adjustments.svg
+redo.svg: arrow-forward-up.svg
+save.svg: device-floppy.svg
+select.svg: pointer.svg
+setup.svg: ruler-measure-2.svg
+undo.svg: arrow-back-up.svg
+validate.svg: checkup-list.svg
