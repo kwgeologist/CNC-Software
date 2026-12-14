@@ -1,0 +1,14 @@
+3bdd7264ea96f97a9df48f77888c464d435533774764804102268491bc377fe0  CNC-Lathe-v0.3.8-Drawing-Audit.md
+8482d5cbc63dd4539bc569972f434d1d0471f008c9c0ef295b4ad322369a4b0a  CNC-Lathe-v0.3.8-Setup-x64.exe
+42f26598f1bf46b7ded68d18629f3c489270f1447f74f87664ee391491059fff  CNC-Lathe-v0.3.8-Test-Report.md
+649466129535177b2e0665655523a9d09540ac2b0694e935db02d07335879ad0  CNC-Lathe-v0.3.8-Windows-PE-Audit.csv
+1e333b1af686b3c998cfb1aef10b657d7851f1311750c8c4a939b2a9fb08470e  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-1.zip
+f2dcbc219c9beeddce49f17cd5b816e746ce87f950760de7ee638cbebbe0cfdd  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-2.zip
+0a88c3685a9085df6d9f0d82d69b322de3f10c816f750268ef561b12c9152ff6  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-3.zip
+28d660c4f93c6e34c7e0b5a7a9183e16e8103518194bfce8c985c3e25d134c9e  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-4.zip
+922757b7b9231dbce19ab09bf5fcab7e1db7f265588a3d9b584686fee958a92f  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-5.zip
+e6393e58b20964a48d129e8eca42b7ffddfe67da3236cbd122f0460448a2101a  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-6.zip
+a740a9d6fc82aa13671d58735c6056f2e5fc2f5d43dbb3da58cf7221e92ad2c6  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-7.zip
+7a1e30a4980203bea711cf2153ca435a0982b20d508930408487b48c7b243220  CNC-Lathe-v0.3.8-Windows-x64-Portable-part-8.zip
+41de129bb6e872bcdc5b722e36470caf184314607ffc2172c80f4b5c6f9cfa57  CNC-Lathe-v0.3.8-screenshots.zip
+3640fb5a37777ed0fb62ef0fa5f1cb84e6b924408cac892603d7c3d4fc5c69de  CNC-Lathe-v0.3.8-source.zip
